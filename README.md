@@ -11,7 +11,7 @@ I am a Front-end and back-end `website developer`, `mobile app developer`, and `
 
 ## Technologies
 
-![My Skills](https://skillicons.dev/icons?i=html,css,sass,js,php,mysql,flutter,md,vscode,figma&theme=light)
+![My Skills](https://skillicons.dev/icons?i=html,css,sass,js,php,mysql,flutter,svelte,md,vscode,figma&theme=light)
 
 ## Have a `design` project? Let's talk on
 
